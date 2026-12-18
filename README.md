@@ -20,7 +20,21 @@ Live app: https://ramalaxmanbuddha-00.github.io/Studysprint/studysprint-v2%20(2)
 - Study coach: tips from simple rules applied to the student's own dashboard data. It does not use an external AI service.
 
 ## Screenshots
-(Add screenshots here)
+**Overview**
+
+![Overview](Screenshot_20261218_06364802.jpg)
+
+**Sessions**
+
+![Sessions](Screenshot_20261218_06370702.jpg)
+
+**Goal**
+
+![Goal](Screenshot_20261218_06371202.jpg)
+
+**Study Timer**
+
+![Study Timer](Screenshot_20261218_06472502.jpg)
 
 ## Tools used
 - Claude (Anthropic AI) for building the app
