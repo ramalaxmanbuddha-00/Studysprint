@@ -22,9 +22,7 @@ Live app: https://ramalaxmanbuddha-00.github.io/Studysprint/studysprint-v2%20(2)
 ## Screenshots
 **Overview**
 
-
-![Overview](Screenshot_20261218_06364802.jpg)
-
+![Overview](Screenshot_20261218_07035202.jpg)
 
 **Sessions**
 
