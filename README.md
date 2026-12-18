@@ -30,7 +30,7 @@ Live app: https://ramalaxmanbuddha-00.github.io/Studysprint/studysprint-v2%20(2)
 
 **Goal**
 
-![Goal](Screenshot_20261218_06371202.jpg)
+![Goal](Screenshot_20261218_06593102.jpg)
 
 **Study Timer**
 
