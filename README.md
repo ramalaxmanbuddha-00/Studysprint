@@ -5,6 +5,10 @@ StudySprint is a browser-based study planner web app. Students log study session
 
 Live app: https://ramalaxmanbuddha-00.github.io/Studysprint/studysprint-v2%20(2).html
 
+##**Explanation video**
+
+Explanation video: https://drive.google.com/file/d/1IHjakOdt49Rfxb_sLhOxJKzfWIoH2l0t/view?usp=drivesdk
+
 ## Features
 1. Add entry: date, subject, minutes, confidence (1-5) with validation. Blank fields, negative numbers, non-whole minutes and future dates are rejected.
 2. Saved history: all records, newest first, kept in the browser after refresh.
